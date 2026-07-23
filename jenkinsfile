@@ -33,6 +33,11 @@ pipeline {
                 sh 'docker ps'
             }
         }
+stage('Build Images') {
+    steps {
+        sh '/usr/bin/docker compose build'
+    }
+}
 
     }
 
